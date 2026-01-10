@@ -1,0 +1,36 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+env/
+.venv/
+
+
+*.log
+*.sqlite3
+
+
+.DS_Store
+Thumbs.db
+
+
+.vscode/
+.idea/
+
+
+node_modules/
+dist/
+
+
+.coverage
+htmlcov/
+
+# ===============================
+# IMPORTANT: DO NOT IGNORE THESE
+# ===============================
+# .kiro/        <-- MUST be tracked
+# data/         <-- Tech catalog
+# templates/    <-- Frontend templates
+# static/       <-- Frontend assets

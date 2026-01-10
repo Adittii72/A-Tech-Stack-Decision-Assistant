@@ -1,0 +1,161 @@
+{
+  "frontend": [
+    {
+      "name": "React",
+      "learning_curve": "medium",
+      "cost": "free",
+      "scalability": "high",
+      "pros": ["Large ecosystem", "Component reusability", "Strong community", "Virtual DOM performance"],
+      "cons": ["Steep learning curve", "Frequent updates", "JSX syntax barrier"],
+      "best_for": ["SPAs", "Complex UIs", "Large teams", "Enterprise applications"]
+    },
+    {
+      "name": "Vue",
+      "learning_curve": "easy",
+      "cost": "free",
+      "scalability": "medium",
+      "pros": ["Easy to learn", "Great documentation", "Flexible", "Progressive framework"],
+      "cons": ["Smaller ecosystem", "Less corporate backing", "Fewer job opportunities"],
+      "best_for": ["Small to medium projects", "Beginners", "Rapid prototyping", "Gradual adoption"]
+    },
+    {
+      "name": "Angular",
+      "learning_curve": "hard",
+      "cost": "free",
+      "scalability": "high",
+      "pros": ["Complete framework", "TypeScript by default", "Enterprise support", "Dependency injection"],
+      "cons": ["Steep learning curve", "Verbose", "Heavy bundle size"],
+      "best_for": ["Enterprise apps", "Large teams", "Long-term projects", "Type-safe development"]
+    },
+    {
+      "name": "Svelte",
+      "learning_curve": "easy",
+      "cost": "free",
+      "scalability": "medium",
+      "pros": ["No virtual DOM", "Small bundle size", "Simple syntax", "Fast performance"],
+      "cons": ["Smaller ecosystem", "Fewer resources", "Less mature tooling"],
+      "best_for": ["Performance-critical apps", "Small projects", "Beginners", "Modern web apps"]
+    },
+    {
+      "name": "Next.js",
+      "learning_curve": "medium",
+      "cost": "free",
+      "scalability": "high",
+      "pros": ["Server-side rendering", "SEO friendly", "Built on React", "Great developer experience"],
+      "cons": ["Requires React knowledge", "Opinionated structure", "Learning curve for SSR"],
+      "best_for": ["SEO-critical sites", "Full-stack apps", "E-commerce", "Content-heavy sites"]
+    }
+  ],
+  "backend": [
+    {
+      "name": "Node.js/Express",
+      "learning_curve": "medium",
+      "cost": "free",
+      "scalability": "high",
+      "pros": ["JavaScript everywhere", "Fast I/O", "Large package ecosystem", "Non-blocking architecture"],
+      "cons": ["Callback complexity", "Not ideal for CPU-intensive tasks", "Weak typing"],
+      "best_for": ["Real-time apps", "APIs", "Microservices", "Chat applications"]
+    },
+    {
+      "name": "Python/Django",
+      "learning_curve": "medium",
+      "cost": "free",
+      "scalability": "high",
+      "pros": ["Batteries included", "Admin panel", "ORM built-in", "Great for rapid development"],
+      "cons": ["Monolithic structure", "Can be overkill for simple APIs", "Slower than compiled languages"],
+      "best_for": ["Full-featured web apps", "Content management", "Admin dashboards", "MVPs"]
+    },
+    {
+      "name": "Python/Flask",
+      "learning_curve": "easy",
+      "cost": "free",
+      "scalability": "medium",
+      "pros": ["Simple and lightweight", "Flexible", "Great for ML/AI integration", "Quick to start"],
+      "cons": ["Minimal built-in features", "Manual setup required", "Not ideal for large apps"],
+      "best_for": ["APIs", "Microservices", "Data science apps", "Prototypes"]
+    },
+    {
+      "name": "Java/Spring Boot",
+      "learning_curve": "hard",
+      "cost": "free",
+      "scalability": "high",
+      "pros": ["Enterprise-grade", "Strong typing", "Mature ecosystem", "Excellent performance"],
+      "cons": ["Verbose code", "Steep learning curve", "Slower development"],
+      "best_for": ["Enterprise applications", "Banking systems", "Large-scale systems", "Microservices"]
+    },
+    {
+      "name": "Go",
+      "learning_curve": "medium",
+      "cost": "free",
+      "scalability": "high",
+      "pros": ["Fast compilation", "Built-in concurrency", "Simple syntax", "Great performance"],
+      "cons": ["Limited ecosystem", "No generics (older versions)", "Verbose error handling"],
+      "best_for": ["Microservices", "Cloud services", "DevOps tools", "High-performance APIs"]
+    },
+    {
+      "name": "Ruby on Rails",
+      "learning_curve": "medium",
+      "cost": "free",
+      "scalability": "medium",
+      "pros": ["Convention over configuration", "Rapid development", "Great for MVPs", "Active community"],
+      "cons": ["Slower performance", "Declining popularity", "Monolithic by default"],
+      "best_for": ["Startups", "MVPs", "Prototypes", "Content-heavy sites"]
+    }
+  ],
+  "database": [
+    {
+      "name": "PostgreSQL",
+      "learning_curve": "medium",
+      "cost": "free",
+      "scalability": "high",
+      "pros": ["ACID compliant", "Feature-rich", "JSON support", "Reliable", "Advanced queries"],
+      "cons": ["More complex setup", "Steeper learning curve", "Requires tuning for performance"],
+      "best_for": ["Complex queries", "Data integrity", "Enterprise apps", "Relational data"]
+    },
+    {
+      "name": "MongoDB",
+      "learning_curve": "easy",
+      "cost": "free",
+      "scalability": "high",
+      "pros": ["Flexible schema", "Easy to start", "Good for JSON data", "Horizontal scaling"],
+      "cons": ["No ACID by default", "Can lead to data inconsistency", "Memory intensive"],
+      "best_for": ["Rapid development", "Unstructured data", "Prototypes", "Real-time analytics"]
+    },
+    {
+      "name": "MySQL",
+      "learning_curve": "easy",
+      "cost": "free",
+      "scalability": "high",
+      "pros": ["Widely used", "Easy to learn", "Good documentation", "Mature ecosystem"],
+      "cons": ["Less feature-rich than PostgreSQL", "Limited JSON support", "Replication complexity"],
+      "best_for": ["Web applications", "E-commerce", "Content management", "Traditional apps"]
+    },
+    {
+      "name": "Redis",
+      "learning_curve": "easy",
+      "cost": "free",
+      "scalability": "high",
+      "pros": ["Extremely fast", "In-memory storage", "Multiple data structures", "Pub/sub support"],
+      "cons": ["Limited by RAM", "Not for primary storage", "Data persistence trade-offs"],
+      "best_for": ["Caching", "Session storage", "Real-time analytics", "Message queues"]
+    },
+    {
+      "name": "SQLite",
+      "learning_curve": "easy",
+      "cost": "free",
+      "scalability": "low",
+      "pros": ["Zero configuration", "Serverless", "Lightweight", "Perfect for embedded systems"],
+      "cons": ["Not for concurrent writes", "Limited scalability", "No user management"],
+      "best_for": ["Mobile apps", "Desktop apps", "Prototypes", "Small projects"]
+    },
+    {
+      "name": "Elasticsearch",
+      "learning_curve": "medium",
+      "cost": "free",
+      "scalability": "high",
+      "pros": ["Full-text search", "Real-time indexing", "Distributed by design", "Analytics capabilities"],
+      "cons": ["Complex setup", "Resource intensive", "Not for primary storage"],
+      "best_for": ["Search engines", "Log analysis", "Analytics", "Text-heavy applications"]
+    }
+  ]
+}

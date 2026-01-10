@@ -1,0 +1,637 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+}
+
+header {
+    background: rgba(44, 62, 80, 0.95);
+    color: white;
+    padding: 1rem 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    backdrop-filter: blur(10px);
+}
+
+header nav {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+header h1 {
+    font-size: 1.8rem;
+    font-weight: 600;
+}
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+/* Hero Section */
+.hero-section {
+    text-align: center;
+    color: white;
+    margin-bottom: 2rem;
+    padding: 2rem 1rem;
+}
+
+.hero-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+    color: white;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.hero-subtitle {
+    font-size: 1.1rem;
+    opacity: 0.95;
+    margin: 0;
+}
+
+/* Container */
+.container {
+    background: white;
+    padding: 0;
+    border-radius: 12px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+}
+
+/* Requirements Card */
+.requirements-card {
+    background: white;
+    padding: 2.5rem;
+    border-radius: 12px;
+    margin-bottom: 2rem;
+}
+
+.card-header {
+    margin-bottom: 2rem;
+    padding-bottom: 1rem;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+.card-header h3 {
+    color: #2c3e50;
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.card-subtitle {
+    color: #7f8c8d;
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+/* Form Styles */
+.form-group {
+    margin-bottom: 2rem;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    color: #2c3e50;
+    font-size: 1.05rem;
+}
+
+.required {
+    color: #e74c3c;
+}
+
+.helper-text {
+    font-size: 0.85rem;
+    color: #95a5a6;
+    margin: 0.25rem 0 0.5rem 0;
+    font-style: italic;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 0.9rem;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    background: #fafafa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 80px;
+    line-height: 1.5;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #667eea;
+    background: white;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+input::placeholder, textarea::placeholder {
+    color: #bdc3c7;
+}
+
+/* Buttons */
+.btn-primary {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.5);
+}
+
+.btn-primary:active {
+    transform: translateY(0);
+}
+
+.btn-icon {
+    font-size: 1.2rem;
+}
+
+/* Results Section */
+.results-container {
+    margin-top: 3rem;
+    padding: 2.5rem;
+    background: white;
+    border-radius: 12px;
+}
+
+.results-header {
+    text-align: center;
+    margin-bottom: 2rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+.results-header h3 {
+    color: #2c3e50;
+    font-size: 1.8rem;
+    margin-bottom: 0.5rem;
+}
+
+.results-header p {
+    color: #7f8c8d;
+    font-size: 1rem;
+}
+
+#recommendations {
+    margin-top: 2rem;
+}
+
+footer {
+    text-align: center;
+    padding: 2rem;
+    color: white;
+    margin-top: 3rem;
+    opacity: 0.9;
+}
+
+/* Trade-off Section */
+.trade-off-section {
+    background: linear-gradient(135deg, #fff9e6 0%, #fff3cd 100%);
+    padding: 2rem;
+    border-radius: 12px;
+    margin-bottom: 2.5rem;
+    border-left: 5px solid #ffc107;
+    box-shadow: 0 4px 15px rgba(255, 193, 7, 0.2);
+    position: relative;
+    overflow: hidden;
+}
+
+.trade-off-section::before {
+    content: "⚖️";
+    position: absolute;
+    top: 1rem;
+    right: 1.5rem;
+    font-size: 3rem;
+    opacity: 0.15;
+}
+
+.trade-off-section h3 {
+    color: #856404;
+    margin-bottom: 0.75rem;
+    font-size: 1.3rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.trade-off-section h3::before {
+    content: "💡";
+    font-size: 1.5rem;
+}
+
+.trade-off-section p {
+    color: #856404;
+    margin: 0;
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+/* Recommendation Cards */
+.recommendation-card {
+    position: relative;
+    background: white;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border-radius: 12px;
+    border: 2px solid #e0e0e0;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+}
+
+.recommendation-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+}
+
+/* Top recommendation highlight */
+.recommendation-card:first-of-type {
+    border: 3px solid #667eea;
+    background: linear-gradient(135deg, #f8f9ff 0%, #ffffff 100%);
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.2);
+}
+
+.recommendation-card:first-of-type .rank-badge {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    font-size: 1.1rem;
+    padding: 0.5rem 1rem;
+    box-shadow: 0 4px 10px rgba(102, 126, 234, 0.3);
+}
+
+.rank-badge {
+    position: absolute;
+    top: 1.5rem;
+    right: 1.5rem;
+    background: #95a5a6;
+    color: white;
+    padding: 0.4rem 0.9rem;
+    border-radius: 25px;
+    font-weight: bold;
+    font-size: 1rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.rec-header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    flex-wrap: wrap;
+}
+
+.rec-header h4 {
+    font-size: 1.6rem;
+    color: #2c3e50;
+    margin: 0;
+}
+
+.category-badge {
+    background: linear-gradient(135deg, #e8f4f8 0%, #d4e9f2 100%);
+    color: #2c3e50;
+    padding: 0.4rem 1rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    border: 1px solid #c5e1ed;
+}
+
+.score {
+    display: inline-block;
+    background: linear-gradient(135deg, #d4edda 0%, #c3e6cb 100%);
+    color: #155724;
+    padding: 0.5rem 1.25rem;
+    border-radius: 25px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    margin: 0.5rem 0 1rem 0;
+    border: 2px solid #b1dfbb;
+}
+
+.explanation {
+    color: #555;
+    font-style: italic;
+    margin: 1.25rem 0;
+    padding: 1rem;
+    background: #f8f9fa;
+    border-radius: 8px;
+    border-left: 4px solid #667eea;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.tech-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem;
+    margin: 1.5rem 0;
+}
+
+.detail-row {
+    padding: 0.75rem 1rem;
+    background: #f8f9fa;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    border: 1px solid #e9ecef;
+}
+
+.detail-row strong {
+    color: #495057;
+}
+
+.pros-cons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.25rem;
+    margin: 1.5rem 0;
+}
+
+.pros, .cons {
+    background: #f8f9fa;
+    padding: 1.25rem;
+    border-radius: 10px;
+    border: 2px solid #e9ecef;
+}
+
+.pros {
+    border-left: 4px solid #27ae60;
+}
+
+.cons {
+    border-left: 4px solid #e74c3c;
+}
+
+.pros strong {
+    color: #27ae60;
+    font-size: 1.05rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.pros strong::before {
+    content: "✓";
+    font-size: 1.2rem;
+}
+
+.cons strong {
+    color: #e74c3c;
+    font-size: 1.05rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.cons strong::before {
+    content: "✗";
+    font-size: 1.2rem;
+}
+
+.pros ul, .cons ul {
+    margin: 0.75rem 0 0 1.5rem;
+    padding: 0;
+}
+
+.pros li, .cons li {
+    margin: 0.5rem 0;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.best-for {
+    margin-top: 1.5rem;
+    padding: 1rem;
+    background: linear-gradient(135deg, #e8f4f8 0%, #d4e9f2 100%);
+    border-radius: 8px;
+    font-size: 0.95rem;
+    border: 2px solid #c5e1ed;
+}
+
+.best-for strong {
+    color: #2c3e50;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.best-for strong::before {
+    content: "🎯";
+    font-size: 1.1rem;
+}
+
+/* Inferred Type Badge */
+.inferred-type-badge {
+    background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
+    padding: 1rem 1.5rem;
+    border-radius: 8px;
+    margin-bottom: 1.5rem;
+    border-left: 4px solid #4caf50;
+    box-shadow: 0 2px 8px rgba(76, 175, 80, 0.15);
+}
+
+.inferred-type-badge p {
+    margin: 0;
+    color: #2e7d32;
+    font-size: 0.95rem;
+}
+
+.inferred-type-badge strong {
+    color: #1b5e20;
+}
+
+/* Checkbox Grid */
+.checkbox-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.checkbox-item {
+    position: relative;
+    cursor: pointer;
+    margin: 0;
+}
+
+.checkbox-item input[type="checkbox"] {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 1rem;
+    background: #fafafa;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.checkbox-item:hover .checkbox-label {
+    background: #f0f0f0;
+    border-color: #667eea;
+}
+
+.checkbox-item input[type="checkbox"]:checked + .checkbox-label {
+    background: linear-gradient(135deg, #e8f0ff 0%, #f0f4ff 100%);
+    border-color: #667eea;
+    border-width: 2px;
+    box-shadow: 0 2px 8px rgba(102, 126, 234, 0.2);
+}
+
+.checkbox-item input[type="checkbox"]:focus + .checkbox-label {
+    outline: 2px solid #667eea;
+    outline-offset: 2px;
+}
+
+.checkbox-icon {
+    font-size: 1.5rem;
+    flex-shrink: 0;
+}
+
+.checkbox-text {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+}
+
+.checkbox-text strong {
+    color: #2c3e50;
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+.checkbox-text small {
+    color: #7f8c8d;
+    font-size: 0.8rem;
+}
+
+.error-message {
+    color: #e74c3c;
+    font-size: 0.9rem;
+    margin-top: 0.5rem;
+    padding: 0.5rem;
+    background: #fee;
+    border-radius: 4px;
+    border-left: 3px solid #e74c3c;
+}
+
+/* Category Sections */
+.category-section {
+    margin-bottom: 3rem;
+}
+
+.category-header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 1.5rem 2rem;
+    border-radius: 12px 12px 0 0;
+    margin-bottom: 0;
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+.category-header h3 {
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+.category-header p {
+    margin: 0.25rem 0 0 0;
+    font-size: 0.9rem;
+    opacity: 0.9;
+}
+
+/* Category-specific styling */
+.category-section .recommendation-card {
+    border-radius: 0;
+    margin-bottom: 0;
+    border-top: none;
+}
+
+.category-section .recommendation-card:last-child {
+    border-radius: 0 0 12px 12px;
+}
+
+.category-section .recommendation-card:not(:last-child) {
+    border-bottom: 2px solid #f0f0f0;
+}
+
+/* Top option in each category */
+.category-section .recommendation-card.category-top {
+    background: linear-gradient(135deg, #f8f9ff 0%, #ffffff 100%);
+    border-left: 5px solid #667eea;
+}
+
+.category-section .recommendation-card.category-top .rank-badge {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    font-size: 0.9rem;
+    padding: 0.4rem 1rem;
+    box-shadow: 0 4px 10px rgba(102, 126, 234, 0.3);
+}
+
+/* Adjust first card in category */
+.category-section .recommendation-card:first-of-type {
+    border-radius: 0;
+    border-top: none;
+}
+
+/* Trade-off List Items */
+.trade-off-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.trade-off-item {
+    background: rgba(255, 255, 255, 0.5);
+    padding: 1rem;
+    border-radius: 8px;
+    border-left: 4px solid #ffc107;
+}
+
+.trade-off-item strong {
+    color: #856404;
+    font-size: 1rem;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.trade-off-item p {
+    color: #856404;
+    margin: 0;
+    line-height: 1.6;
+}

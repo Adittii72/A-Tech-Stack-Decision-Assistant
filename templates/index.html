@@ -1,0 +1,164 @@
+{% extends "base.html" %}
+
+{% block title %}Home - Tech Stack Assistant{% endblock %}
+
+{% block content %}
+<div class="hero-section">
+    <h2>Find Your Perfect Tech Stack</h2>
+    <p class="hero-subtitle">Answer a few questions and get personalized, AI-powered recommendations</p>
+</div>
+
+<div class="container">
+    <div class="requirements-card">
+        <div class="card-header">
+            <h3>📋 Your Requirements</h3>
+            <p class="card-subtitle">Tell us about your project so we can find the best match</p>
+        </div>
+        
+        <form id="constraintForm">
+            <div class="form-group">
+                <label for="project_description">
+                    What are you building?
+                    <span class="required">*</span>
+                </label>
+                <p class="helper-text">Describe your project in your own words (e.g., "an e-commerce website", "a mobile fitness app", "a REST API for user management")</p>
+                <textarea id="project_description" name="project_description" rows="3" placeholder="e.g., I'm building a social media platform for pet owners..." required></textarea>
+            </div>
+            
+            <div class="form-group">
+                <label for="team_size">
+                    How many people on your team?
+                    <span class="required">*</span>
+                </label>
+                <p class="helper-text">Smaller teams benefit from simpler technologies</p>
+                <input type="number" id="team_size" name="team_size" min="1" max="100" placeholder="e.g., 3" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="budget">
+                    What's your budget level?
+                    <span class="required">*</span>
+                </label>
+                <p class="helper-text">This helps us recommend cost-appropriate solutions</p>
+                <select id="budget" name="budget" required>
+                    <option value="">Select budget level...</option>
+                    <option value="low">💰 Low (Startup/Personal Project)</option>
+                    <option value="medium">💰💰 Medium (Small Business)</option>
+                    <option value="high">💰💰💰 High (Enterprise)</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label>
+                    What matters most to you?
+                    <span class="required">*</span>
+                </label>
+                <p class="helper-text">Select all priorities that are important for your project (choose at least one)</p>
+                <div class="checkbox-grid">
+                    <label class="checkbox-item">
+                        <input type="checkbox" name="priority" value="speed">
+                        <span class="checkbox-label">
+                            <span class="checkbox-icon">⚡</span>
+                            <span class="checkbox-text">
+                                <strong>Development Speed</strong>
+                                <small>Get to market quickly</small>
+                            </span>
+                        </span>
+                    </label>
+                    
+                    <label class="checkbox-item">
+                        <input type="checkbox" name="priority" value="scalability">
+                        <span class="checkbox-label">
+                            <span class="checkbox-icon">📈</span>
+                            <span class="checkbox-text">
+                                <strong>Scalability</strong>
+                                <small>Handle growth & traffic</small>
+                            </span>
+                        </span>
+                    </label>
+                    
+                    <label class="checkbox-item">
+                        <input type="checkbox" name="priority" value="cost">
+                        <span class="checkbox-label">
+                            <span class="checkbox-icon">💵</span>
+                            <span class="checkbox-text">
+                                <strong>Cost Efficiency</strong>
+                                <small>Minimize expenses</small>
+                            </span>
+                        </span>
+                    </label>
+                    
+                    <label class="checkbox-item">
+                        <input type="checkbox" name="priority" value="learning">
+                        <span class="checkbox-label">
+                            <span class="checkbox-icon">🎓</span>
+                            <span class="checkbox-text">
+                                <strong>Easy Learning</strong>
+                                <small>Simple for beginners</small>
+                            </span>
+                        </span>
+                    </label>
+                    
+                    <label class="checkbox-item">
+                        <input type="checkbox" name="priority" value="performance">
+                        <span class="checkbox-label">
+                            <span class="checkbox-icon">🚀</span>
+                            <span class="checkbox-text">
+                                <strong>Performance</strong>
+                                <small>Fast execution & response</small>
+                            </span>
+                        </span>
+                    </label>
+                    
+                    <label class="checkbox-item">
+                        <input type="checkbox" name="priority" value="security">
+                        <span class="checkbox-label">
+                            <span class="checkbox-icon">🔒</span>
+                            <span class="checkbox-text">
+                                <strong>Security</strong>
+                                <small>Protect data & users</small>
+                            </span>
+                        </span>
+                    </label>
+                    
+                    <label class="checkbox-item">
+                        <input type="checkbox" name="priority" value="community">
+                        <span class="checkbox-label">
+                            <span class="checkbox-icon">👥</span>
+                            <span class="checkbox-text">
+                                <strong>Community Support</strong>
+                                <small>Active ecosystem & help</small>
+                            </span>
+                        </span>
+                    </label>
+                    
+                    <label class="checkbox-item">
+                        <input type="checkbox" name="priority" value="flexibility">
+                        <span class="checkbox-label">
+                            <span class="checkbox-icon">🔧</span>
+                            <span class="checkbox-text">
+                                <strong>Flexibility</strong>
+                                <small>Customizable & adaptable</small>
+                            </span>
+                        </span>
+                    </label>
+                </div>
+                <p class="error-message" id="priority-error" style="display: none;">Please select at least one priority</p>
+            </div>
+            
+            <button type="submit" class="btn-primary">
+                <span class="btn-icon">🔍</span>
+                Get My Recommendations
+            </button>
+        </form>
+    </div>
+    
+    <div id="results" class="results-container" style="display: none;">
+        <div class="results-header">
+            <h3>🎯 Your Personalized Recommendations</h3>
+            <p>Based on your requirements, here are the best technology options</p>
+        </div>
+        <div id="recommendations"></div>
+    </div>
+</div>
+{% endblock %}
